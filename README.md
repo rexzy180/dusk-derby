@@ -1,8 +1,8 @@
 # Dusk Derby
 
-[![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-![rank](https://make.fun/badge/best-soccer-game-20261207-1600/rank.svg?repo=rexzy180/dusk-derby)
-![reward](https://make.fun/badge/best-soccer-game-20261207-1600/reward.svg?repo=rexzy180/dusk-derby)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/rexzy180/dusk-derby/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/rexzy180/dusk-derby/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A 6-a-side soccer game under dusk floodlights. Duskside (teal) vs Riverbend
 (coral) in a three-minute match shown as ninety minutes, with a reacting
